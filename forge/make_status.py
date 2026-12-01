@@ -49,7 +49,9 @@ def last_trading_day(y, m):
         return d
 today = date.today()
 nxt = last_trading_day(today.year, today.month)
-if nxt < today: nxt = last_trading_day(today.year + (today.month == 12), today.month % 12 + 1)
+last_rot = last_rotation["date"]
+if nxt < today or (last_rot and str(nxt) <= last_rot):
+    nxt = last_trading_day(today.year + (today.month == 12), today.month % 12 + 1)
 
 out = {"generated": datetime.now().strftime("%Y-%m-%d %H:%M"), "summary": summary, "series": series,
        "holdings": holdings, "last_rotation": last_rotation, "next_rotation": str(nxt)}
