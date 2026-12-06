@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30 18:47",
+ "generated": "2026-12-06 10:58",
  "summary": {
   "start": "2026-10-06",
-  "asof": "2026-11-30",
-  "nav": 101595.36,
-  "ret": 2.01,
-  "bench_ret": 4.81,
-  "gap": -2.81,
+  "asof": "2026-12-04",
+  "nav": 102127.38,
+  "ret": 2.54,
+  "bench_ret": 3.31,
+  "gap": -0.77,
   "max_dd": -8.26
  },
  "series": [
@@ -199,6 +199,26 @@
    "t": "2026-11-30",
    "nav": 102.006,
    "bench": 104.815
+  },
+  {
+   "t": "2026-12-01",
+   "nav": 101.696,
+   "bench": 104.394
+  },
+  {
+   "t": "2026-12-02",
+   "nav": 101.394,
+   "bench": 103.349
+  },
+  {
+   "t": "2026-12-03",
+   "nav": 101.762,
+   "bench": 103.393
+  },
+  {
+   "t": "2026-12-04",
+   "nav": 102.54,
+   "bench": 103.307
   }
  ],
  "holdings": [
@@ -268,9 +288,9 @@
   {
    "symbol": "GLAXO",
    "qty": 1.055,
-   "entry_price": 2821.0,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null
   },
   {
    "symbol": "GLENMARK",
@@ -282,16 +302,16 @@
   {
    "symbol": "GROWW",
    "qty": 13.242,
-   "entry_price": 224.74,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null
   },
   {
    "symbol": "IDFCFIRSTB",
    "qty": 33.723,
-   "entry_price": 88.25,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": 81.29,
+   "entry_date": "2026-10-06",
+   "entry_value": 2741.33
   },
   {
    "symbol": "INDHOTEL",
@@ -317,9 +337,9 @@
   {
    "symbol": "KALYANKJIL",
    "qty": 4.508,
-   "entry_price": 660.1,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null
   },
   {
    "symbol": "LAURUSLABS",
@@ -331,16 +351,16 @@
   {
    "symbol": "LENSKART",
    "qty": 4.024,
-   "entry_price": 739.55,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null
   },
   {
    "symbol": "LODHA",
    "qty": 2.284,
-   "entry_price": 1303.2,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": 1136.7,
+   "entry_date": "2026-10-06",
+   "entry_value": 2595.82
   },
   {
    "symbol": "MAHABANK",
@@ -366,9 +386,9 @@
   {
    "symbol": "MOTILALOFS",
    "qty": 2.43,
-   "entry_price": 1224.95,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": 1082.0,
+   "entry_date": "2026-10-06",
+   "entry_value": 2628.74
   },
   {
    "symbol": "NYKAA",
@@ -380,9 +400,9 @@
   {
    "symbol": "OBEROIRLTY",
    "qty": 1.522,
-   "entry_price": 1955.0,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null
   },
   {
    "symbol": "PAYTM",
@@ -394,9 +414,9 @@
   {
    "symbol": "PETRONET",
    "qty": 8.98,
-   "entry_price": 331.4,
-   "entry_date": "2026-11-30",
-   "entry_value": 2976.04
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null
   },
   {
    "symbol": "PHOENIXLTD",
@@ -414,28 +434,24 @@
   }
  ],
  "last_rotation": {
-  "date": "2026-11-30",
+  "date": "2026-10-30",
   "sells": [
-   "PERSISTENT",
-   "KPRMILL",
-   "APLAPOLLO",
-   "LLOYDSME",
-   "OFSS",
-   "MANKIND",
-   "BHARATFORG",
-   "GVT&D",
-   "LTTS"
+   "INDUSINDBK",
+   "HINDCOPPER",
+   "NAM-INDIA",
+   "MOTILALOFS",
+   "IDFCFIRSTB",
+   "AUBANK",
+   "LODHA"
   ],
   "buys": [
-   "KALYANKJIL",
-   "MOTILALOFS",
-   "GROWW",
-   "LENSKART",
-   "PETRONET",
-   "LODHA",
-   "GLAXO",
-   "OBEROIRLTY",
-   "IDFCFIRSTB"
+   "GLENMARK",
+   "MARICO",
+   "MANKIND",
+   "LTTS",
+   "PERSISTENT",
+   "INDHOTEL",
+   "KPRMILL"
   ]
  },
  "next_rotation": "2026-12-31"
